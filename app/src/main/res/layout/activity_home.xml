@@ -1,0 +1,31 @@
+<!-- 파일: app/src/main/res/layout/activity_home.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- 기존 버튼들 -->
+    <Button
+        android:id="@+id/btn_workout_record"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="운동 기록 보기"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btn_chart"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="차트 보기"
+        android:layout_marginBottom="16dp" />
+
+    <!-- 새로 추가할 “내 정보” 버튼 -->
+    <Button
+        android:id="@+id/btn_my_info"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="내 정보" />
+</LinearLayout>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/select_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- RecyclerView: 운동 종목 리스트 -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_exercises"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- 커스텀 종목 추가 버튼 -->
+    <Button
+        android:id="@+id/btn_add_custom_exercise"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="직접 입력으로 종목 추가"
+        android:layout_marginTop="8dp" />
+
+    <!-- 완료 버튼 -->
+    <Button
+        android:id="@+id/btn_done_selection"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="선택 완료"
+        android:layout_marginTop="12dp" />
+</LinearLayout>

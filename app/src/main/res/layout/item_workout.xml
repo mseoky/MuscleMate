@@ -1,0 +1,35 @@
+<!-- 파일: app/src/main/res/layout/item_workout.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp">
+
+    <!-- 운동 종목 이름 -->
+    <TextView
+        android:id="@+id/tv_exercise_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="3"
+        android:text="운동명"
+        android:textSize="16sp" />
+
+    <!-- 마지막 무게 -->
+    <TextView
+        android:id="@+id/tv_last_weight"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:gravity="end"
+        android:text="0kg" />
+
+    <!-- 마지막 횟수 -->
+    <TextView
+        android:id="@+id/tv_last_reps"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:gravity="end"
+        android:text="0회" />
+
+</LinearLayout>

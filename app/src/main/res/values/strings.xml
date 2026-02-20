@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">MuscleMate</string>
+    <string name="workout_record_title">운동 기록</string>
+    <string name="chart_title">운동 차트</string>
+    <string name="btn_go_home">홈 화면으로 이동</string>
+    <string name="welcome_main">MuscleMate 앱에 오신 것을 환영합니다!</string>
+    <string name="welcome_home">환영합니다!\nMuscleMate 홈 화면입니다.</string>
+    <string name="click_item_to_view_chart">항목을 클릭하여 차트 보기</string>
+</resources>

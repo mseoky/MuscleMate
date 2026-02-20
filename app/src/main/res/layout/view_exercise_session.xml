@@ -1,0 +1,74 @@
+<!-- res/layout/view_exercise_session.xml -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/exercise_section_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingBottom="24dp"
+    android:layout_marginBottom="16dp"
+    android:background="@drawable/outline_gray_rounded">
+
+    <TextView
+        android:id="@+id/tv_exercise_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Exercise Name"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:padding="12dp"
+        android:background="#E0E0E0" />
+
+    <TextView
+        android:id="@+id/tv_warmup_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Warm-up Sets"
+        android:textSize="16sp"
+        android:paddingStart="12dp"
+        android:paddingTop="12dp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:id="@+id/container_warmup_sets"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp" />
+
+    <Button
+        android:id="@+id/btn_add_warmup_set"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="+ Add Warm-up Set"
+        android:layout_marginStart="12dp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#CCCCCC"
+        android:layout_marginVertical="12dp" />
+
+    <TextView
+        android:id="@+id/tv_working_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Working Sets"
+        android:textSize="16sp"
+        android:paddingStart="12dp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:id="@+id/container_working_sets"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp" />
+
+    <Button
+        android:id="@+id/btn_add_working_set"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="+ Add Working Set"
+        android:layout_marginStart="12dp" />
+</LinearLayout>

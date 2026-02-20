@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/session_scroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:id="@+id/session_root"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- 1) 선택된 운동명 (상단에 표시) -->
+        <TextView
+            android:id="@+id/tv_selected_exercise"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Exercise Name"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingBottom="12dp" />
+
+        <!-- 2) Warm-up Sets 제목 -->
+        <TextView
+            android:id="@+id/tv_warmup_label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Warm-up Sets"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:paddingTop="8dp"
+            android:paddingBottom="4dp" />
+
+        <!-- 3) Warm-up 세트들을 담을 컨테이너 -->
+        <LinearLayout
+            android:id="@+id/container_warmup_sets"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <!-- 4) Warm-up 세트 추가 버튼 -->
+        <Button
+            android:id="@+id/btn_add_warmup_set"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+ Add Warm-up Set"
+            android:layout_marginTop="8dp" />
+
+        <!-- 5) 구분선 -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#CCCCCC"
+            android:layout_marginVertical="12dp" />
+
+        <!-- 6) Working Sets 제목 -->
+        <TextView
+            android:id="@+id/tv_working_label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Working Sets"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:paddingTop="8dp"
+            android:paddingBottom="4dp" />
+
+        <!-- 7) Working 세트들을 담을 컨테이너 -->
+        <LinearLayout
+            android:id="@+id/container_working_sets"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <!-- 8) Working 세트 추가 버튼 -->
+        <Button
+            android:id="@+id/btn_add_working_set"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+ Add Working Set"
+            android:layout_marginTop="8dp" />
+
+        <!-- 9) 완료(세션 종료) 버튼 추가 -->
+        <Button
+            android:id="@+id/btn_finish_session"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Finish Session"
+            android:layout_marginTop="16dp" />
+
+    </LinearLayout>
+</ScrollView>

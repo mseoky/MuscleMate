@@ -1,0 +1,88 @@
+<!-- 파일: app/src/main/res/layout/activity_workout_record.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/ll_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    tools:context=".WorkoutRecordActivity">
+
+    <!-- (1) Recyclerview 를 최상단에 배치 -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_workouts"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- (2) 아래에 “기록 입력” 양식 / 버튼 등 -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fillViewport="true"
+        android:layout_marginTop="16dp">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- 날짜 선택 -->
+            <TextView
+                android:id="@+id/tvRecordDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="날짜 선택"
+                android:textSize="16sp"
+                android:padding="12dp"
+                android:background="@drawable/outline_gray_rounded"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <!-- 운동 종목 EditText -->
+            <EditText
+                android:id="@+id/etExerciseName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="운동 종목 (예: 벤치프레스)"
+                android:inputType="text"
+                android:layout_marginTop="16dp" />
+
+            <!-- 무게 EditText -->
+            <EditText
+                android:id="@+id/etWeight"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="사용한 무게 (kg)"
+                android:inputType="numberDecimal"
+                android:layout_marginTop="12dp" />
+
+            <!-- 횟수 EditText -->
+            <EditText
+                android:id="@+id/etReps"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="횟수 (회)"
+                android:inputType="number"
+                android:layout_marginTop="12dp" />
+
+            <!-- 메모 EditText -->
+            <EditText
+                android:id="@+id/etNotes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="메모 (선택)"
+                android:inputType="textMultiLine"
+                android:lines="3"
+                android:layout_marginTop="12dp" />
+
+            <!-- 기록 저장 버튼 -->
+            <Button
+                android:id="@+id/btnSaveRecord"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="기록 저장"
+                android:layout_marginTop="24dp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
