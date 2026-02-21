@@ -2,7 +2,7 @@
 
 > **Note:** 본 프로젝트는 부산대학교 **소프트웨어설계및실험 (COMPUTER SOFTWARE DESIGN & LAB)** 과목의 텀프로젝트로 제작되었습니다.
 
-## 📺 시현 영상 (Demo Video)
+## 📺 시연 영상 (Demo Video)
 [![MuscleMate Demo](https://img.youtube.com/vi/AWGQ1JCi8uw/0.jpg)](https://youtu.be/AWGQ1JCi8uw)
 
 ## 🖼 UI/UX 흐름
